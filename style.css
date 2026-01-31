@@ -1,0 +1,130 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Page */
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #eef1f5;
+}
+
+/* Wrapper */
+.wrapper {
+  padding: 1rem;
+}
+
+/* Card */
+.card {
+  display: grid;
+  grid-template-columns: 6px 1fr;
+  max-width: 380px;
+  background: #eef1f5;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow:
+    8px 8px 16px #d1d9e6,
+   -8px -8px 16px #ffffff;
+  animation: slideIn 0.8s ease forwards;
+}
+
+/* Accent Bar */
+.accent {
+  background: linear-gradient(180deg, #667eea, #764ba2);
+}
+
+/* Content */
+.content {
+  padding: 1.8rem;
+  text-align: center;
+}
+
+/* Initials */
+.initials {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.5rem;
+  display: grid;
+  place-items: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .initials {
+  transform: scale(1.1);
+}
+
+/* Text */
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.2rem;
+}
+
+.title {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+p {
+  font-size: 0.9rem;
+  color: #374151;
+  margin: 1rem 0 1.4rem;
+  line-height: 1.5;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.8rem;
+}
+
+button {
+  padding: 0.55rem 1.4rem;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  background: #667eea;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(102,126,234,0.3);
+}
+
+button.outline {
+  background: transparent;
+  color: #667eea;
+  border: 2px solid #667eea;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .card {
+    max-width: 420px;
+  }
+}
+
+/* Animation */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
